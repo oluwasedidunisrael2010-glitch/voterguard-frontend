@@ -1,0 +1,6 @@
+{
+  "name": "Meridian",
+  "description": "Offline-first task management workspace with local persistence, sync queue orchestration, and responsive team dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
